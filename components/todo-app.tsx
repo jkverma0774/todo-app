@@ -41,10 +41,11 @@ export function TodoApp({ initialTodos, dbError }: TodoAppProps) {
     if (formState.success) {
       formRef.current?.reset();
       setMessage(null);
+      router.refresh();
     } else if (formState.error) {
       setMessage(formState.error);
     }
-  }, [formState]);
+  }, [formState, router]);
 
   async function executeMutation(
     id: string,
