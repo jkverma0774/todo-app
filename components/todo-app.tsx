@@ -6,10 +6,10 @@ import { useRouter } from "next/navigation";
 import {
   createTodoAction,
   deleteTodoAction,
-  initialFormState,
   toggleTodoAction,
   updateTodoAction,
 } from "@/app/actions";
+import { initialFormState } from "@/app/form-state";
 import type { Todo, TodoFilter, TodoMutationResult } from "@/lib/todo-types";
 import { filterTodos } from "@/lib/todo-utils";
 

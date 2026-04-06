@@ -11,11 +11,6 @@ import {
 } from "@/lib/todo-service";
 import type { FormActionState } from "@/lib/todo-types";
 
-export const initialFormState: FormActionState = {
-  success: false,
-  error: null,
-};
-
 export async function createTodoAction(
   _previousState: FormActionState,
   formData: FormData
